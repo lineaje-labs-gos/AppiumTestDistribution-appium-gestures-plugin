@@ -1,6 +1,6 @@
 {
   "name": "appium-gestures-plugin",
-  "version": "4.0.1",
+  "version": "4.0.1-lineaje-01",
   "description": "This is an Appium plugin designed to perform gestures using W3C Actions.",
   "main": "./lib/index.js",
   "scripts": {
@@ -19,7 +19,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/AppiumTestDistribution/appium-gestures-plugin.git"
+    "url": "https://github.com/lineaje-labs-gos/AppiumTestDistribution-appium-gestures-plugin"
   },
   "contributors": [
     {
@@ -29,6 +29,10 @@
     {
       "name": "Srinivasan Sekar",
       "email": "srinivasan.sekar1990@gmail.com"
+    },
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
     }
   ],
   "license": "ISC",
